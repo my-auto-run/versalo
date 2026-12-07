@@ -17,6 +17,8 @@ Open http://localhost:8000. No build step, package installation, backend, or dat
 ```text
 versalo/
 ├── index.html
+├── robots.txt
+├── sitemap.xml
 ├── assets/
 │   ├── css/style.css
 │   ├── js/main.js
@@ -25,28 +27,6 @@ versalo/
 │       └── og-image.png
 └── README.md
 ```
-
-## Deploy to GitHub Pages
-
-1. Create a public GitHub repository named `versalo` (or choose another name).
-2. In `index.html`, replace `https://YOUR-GITHUB-USERNAME.github.io/versalo/` in all three metadata URLs (`canonical`, `og:url`, `og:image`) with the actual public base URL. Keep the image path suffix in `og:image`. Adjust the repository name if needed.
-3. Commit all project files to the repository root on `main`.
-4. Open repository **Settings → Pages → Build and deployment → Deploy from a branch**. Select `main` and `/ (root)`, then Save.
-5. Open the published URL and confirm that all assets load and the signup form works.
-6. Run https://pagespeed.web.dev/ with the published URL, select Mobile, and confirm the Performance score is at least 90. The live score must be measured after deployment; it has not been verified by this project draft.
-7. Submit the public page URL and repository URL in the hiring form. Keep the page online until the hiring team responds.
-
-## Validation and analytics
-
-The form uses HTML semantics, JavaScript validation, inline field errors, accessible labels and feedback, and a success message without navigation or reload. Whitespace-only names are invalid. Email validation uses the browser's email validity and a simple dotted-domain check. It checks syntax, not mailbox existence.
-
-On each valid submit, exactly one event is appended to the existing or initialized `window.dataLayer` queue:
-
-```js
-window.dataLayer.push({event: "generate_lead", plan: "starter"});
-```
-
-The invalid-submit path does not push an event. No names or emails are transmitted, stored, or added to the analytics queue. This is intentionally a front-end simulation: the task does not request real registration or analytics delivery.
 
 ## Review checklist
 

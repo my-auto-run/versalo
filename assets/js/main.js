@@ -8,6 +8,12 @@ const nameInput = document.getElementById('name');
 const emailInput = document.getElementById('email');
 const successMessage = document.getElementById('success-message');
 const submitButton = form.querySelector('button[type="submit"]');
+const signupCard = document.getElementById('signup');
+const signupView = document.getElementById('signup-view');
+const signupSuccess = document.getElementById('signup-success');
+const welcomeHeading = document.getElementById('welcome-heading');
+const welcomeName = document.getElementById('welcome-name');
+const logoutButton = document.getElementById('logout-button');
 
 function showError(input, message) {
     document.getElementById(`${input.id}-error`).textContent = message;
@@ -48,12 +54,27 @@ function handleSubmit(event) {
         return;
     }
 
+    const name = nameInput.value.trim();
+    signupCard.style.minHeight = `${Math.ceil(signupCard.getBoundingClientRect().height)}px`;
     window.dataLayer.push({event: "generate_lead", plan: "starter"});
     form.reset();
+    welcomeName.textContent = name;
+    signupView.hidden = true;
+    signupSuccess.hidden = false;
     successMessage.textContent = 'Success! Your signup is complete.';
+    welcomeHeading.focus();
 }
 
 form.addEventListener('submit', handleSubmit);
+
+logoutButton.addEventListener('click', () => {
+    signupSuccess.hidden = true;
+    signupView.hidden = false;
+    successMessage.textContent = '';
+    welcomeName.textContent = '';
+    signupCard.style.minHeight = '';
+    nameInput.focus();
+});
 
 // Revalidate previously invalid fields as the user corrects them.
 for (const [input, validate] of [[nameInput, validateName], [emailInput, validateEmail]]) {

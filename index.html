@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Versalo | Translate your Shopify store into 30 languages</title>
   <meta name="description" content="Translate your Shopify store into 30 languages in one click with Versalo. Reach more customers with the Starter plan for $19/month.">
-  <!-- Replace my-auto-run before publishing. See README. -->
   <link rel="canonical" href="https://my-auto-run.github.io/versalo/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sell in 30 languages by Friday | Versalo">
@@ -14,17 +13,18 @@
   <meta property="og:image" content="https://my-auto-run.github.io/versalo/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Versalo — Sell in 30 languages by Friday">
+  <meta property="og:image:alt" content="Versalo: one-click Shopify store translation into 30 languages. Starter plan, $19/month.">
   <meta name="theme-color" content="#f6f7f2">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <header class="site-header container">
     <a class="brand" href="#top" aria-label="Versalo home">
       <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="currentColor"/><path d="M8 10l9 15 9-15M14 10l3 5 3-5" fill="none" stroke="#d5fa93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Versalo<span>.</span>
+      Versalo
     </a>
     <nav aria-label="Main navigation">
       <a class="nav-link" href="#benefits">Benefits</a>
@@ -32,7 +32,7 @@
       <a class="button button-small" href="#signup">Get started <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main id="top" class="container">
+  <main id="top" class="container" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot"></span> BUILT FOR SHOPIFY STORES</p>
@@ -41,7 +41,7 @@
         <a class="button hero-button" href="#signup">Get started <span aria-hidden="true">→</span></a>
         <p class="hero-note">Starter plan · $19/month</p>
       </div>
-      <div class="hero-visual" aria-hidden="true">
+      <div class="hero-visual" role="img" aria-label="Illustration of a Shopify storefront with a product preview and English, Spanish and French listed as ready languages.">
         <div class="visual-top"><span>YOUR STORE, EVERYWHERE.</span><span class="visual-index">01 / 30</span></div>
         <div class="store-preview">
           <div class="store-top"><span class="window-dots"><i></i><i></i><i></i></span><span>your-store.shop</span><span>•••</span></div>
@@ -66,18 +66,31 @@
     <section id="pricing" class="conversion" aria-labelledby="pricing-title">
       <div class="pricing-copy"><p class="eyebrow">SIMPLE PRICING</p><h2 id="pricing-title">Your next market starts here.</h2><p>Start small and think global with a straightforward monthly plan.</p><article class="pricing-card" aria-label="Starter pricing plan"><h3>Starter</h3><p class="price"><strong>$19</strong><span>/month</span></p><ul><li>Translate into 30 languages</li><li>One-click store translation</li><li>Made for Shopify stores</li></ul></article></div>
       <div id="signup" class="signup-card">
-        <p class="eyebrow">GET STARTED</p><h2>Create your account</h2><p>Take the first step toward a multilingual store.</p>
-        <form id="signup-form" method="post" novalidate>
-          <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required aria-describedby="name-error"><p class="field-error" id="name-error" aria-live="polite"></p></div>
-          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required aria-describedby="email-error"><p class="field-error" id="email-error" aria-live="polite"></p></div>
-          <button type="submit" class="button submit-button" disabled>Sign up <span aria-hidden="true">→</span></button>
+        <div id="signup-view" class="signup-view">
+          <p class="eyebrow">GET STARTED</p><h2>Create your account</h2><p>Take the first step toward a multilingual store.</p>
+          <form id="signup-form" method="post" novalidate>
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required aria-describedby="name-error"><p class="field-error" id="name-error" aria-live="polite"></p></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required aria-describedby="email-error"><p class="field-error" id="email-error" aria-live="polite"></p></div>
+            <button type="submit" class="button submit-button" disabled>Sign up <span aria-hidden="true">→</span></button>
+            <p class="form-note">Demo signup — no data is sent or stored.</p>
+            <noscript><p>Enable JavaScript to use this demo form.</p></noscript>
+          </form>
+        </div>
+        <div id="signup-success" class="signup-success" hidden>
+          <span class="welcome-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>
+          <p class="eyebrow">STARTER PLAN</p>
+          <h2 id="welcome-heading" tabindex="-1">Welcome, <span id="welcome-name"></span>!</h2>
           <p id="success-message" class="success" role="status" aria-live="polite"></p>
-          <p class="form-note">Demo signup — no data is sent or stored.</p>
-          <noscript><p>Enable JavaScript to use this demo form.</p></noscript>
-        </form>
+          <button id="logout-button" class="button logout-button" type="button">Log out <span aria-hidden="true">→</span></button>
+          <p class="form-note">Demo account — no data is sent or stored.</p>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer container"><span class="footer-brand">Versalo.</span><span>A fictional product demo for Shopify store owners.</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="site-footer container">
+    <a class="brand footer-brand" href="#top" aria-label="Versalo home"><svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="currentColor"/><path d="M8 10l9 15 9-15M14 10l3 5 3-5" fill="none" stroke="#d5fa93" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Versalo</a>
+    <span>© 2026 Versalo. All rights reserved.</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
